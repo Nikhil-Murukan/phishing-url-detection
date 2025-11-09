@@ -72,12 +72,33 @@ COMMON_MULTI_LEVEL_SUFFIXES = {
 # CSV header (final)
 # -----------------------------------------------------------
 
+# CSV_HEADER = [
+#     "url","domain","subdomain","sld","tld","tld_category","tld_is_multi_level",
+#     "domain_length","sld_length","tld_length","num_subdomains","longest_subdomain_len",
+#     "num_digits","num_letters","num_hyphens","char_diversity","entropy","dga_score",
+#     "token_count","vowel_ratio","consonant_ratio","contains_suspicious_keyword",
+#     "contains_brand_keyword","is_punycode","min_brand_edit_distance","label"
+# ]
+
 CSV_HEADER = [
-    "url","domain","subdomain","sld","tld","tld_category","tld_is_multi_level",
-    "domain_length","sld_length","tld_length","num_subdomains","longest_subdomain_len",
-    "num_digits","num_letters","num_hyphens","char_diversity","entropy","dga_score",
-    "token_count","vowel_ratio","consonant_ratio","contains_suspicious_keyword",
-    "contains_brand_keyword","is_punycode","min_brand_edit_distance","label"
+    "url",
+    "tld_category",
+    "domain_length",
+    "sld_length",
+    "tld_length",
+    "num_subdomains",
+    "longest_subdomain_len",
+    "num_digits",
+    "num_hyphens",
+    "char_diversity",
+    "entropy",
+    "dga_score",
+    "token_count",
+    "vowel_ratio",
+    "contains_suspicious_keyword",
+    "contains_brand_keyword",
+    "min_brand_edit_distance",
+    "label"
 ]
 
 # -----------------------------------------------------------
@@ -216,10 +237,10 @@ def extract_features_single(url: str, brands, keywords):
 
     row = {
         "url": url,
-        "domain": domain,
-        "subdomain": subdomain,
+        # "domain": domain,
+        # "subdomain": subdomain,
         # "sld": sld,
-        "tld": tld,
+        # "tld": tld,
         "tld_category": cat,
         # "tld_is_multi_level": multi,
         "domain_length": len(host),
