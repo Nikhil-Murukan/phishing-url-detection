@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 
 """
 URL Tightly-Bound Domain Feature Extractor (streaming & parallel)
@@ -115,7 +114,7 @@ def shannon_entropy(s: str) -> float:
     n = len(s)
     return -sum((c/n) * math.log(c/n, 2) for c in counts.values())
 
-# DGA scoring method as agreed
+# DGA scoring
 def dga_score(domain: str) -> float:
     if not domain:
         return 0.0
