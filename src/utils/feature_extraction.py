@@ -36,10 +36,19 @@ except Exception:
 # Default keyword lists
 # -----------------------------------------------------------
 
-DEFAULT_BRANDS = {
-    "google","facebook","paypal","amazon","apple","microsoft","instagram",
-    "whatsapp","netflix","linkedin","adobe","spotify","tiktok"
-}
+DEFAULT_BRANDS = [
+    "apple", "google", "microsoft", "amazon", "samsung", "coca-cola", "toyota", "mcdonald's", "nike", "mercedes-benz",
+    "bmw", "visa", "intel", "facebook", "disney", "louis vuitton", "starbucks", "adidas", "netflix", "huawei",
+    "audi", "porsche", "pepsi", "oracle", "ibm", "honda", "dell", "nissan", "sony", "ikea",
+    "h&m", "volkswagen", "ford", "mastercard", "cisco", "ups", "zara", "gucci", "hyundai", "shell",
+    "l'oréal", "abb", "panasonic", "philips", "cartier", "rolex", "prada", "tiffany & co.", "heineken", "budweiser",
+    "fedex", "jpmorgan chase", "bank of america", "american express", "tencent", "alibaba", "dell technologies", "siemens", "ge", "kia",
+    "mitsubishi", "lg", "accenture", "lenovo", "uber", "airbnb", "paypal", "ebay", "costco", "walmart",
+    "target", "chanel", "hermès", "burberry", "subaru", "mazda", "black & decker", "ray-ban", "canon", "nikon",
+    "asus", "acer", "spotify", "reddit", "twitch", "tiktok", "nestlé", "colgate", "unilever", "danone",
+    "caterpillar", "3m", "peugeot", "john deere", "general motors", "johnson", "pfizer", "chevron", "exxonmobil"
+]
+
 
 DEFAULT_PHISHING_KEYWORDS = {
     "login","signin","verify","update","account","billing","password","reset",
