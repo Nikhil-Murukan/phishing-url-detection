@@ -11,11 +11,9 @@ Usage:
 
 import argparse
 import csv
-import io
 import math
 import os
 import re
-import sys
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
@@ -144,7 +142,7 @@ def dga_score(domain: str) -> float:
     consonant_ratio = 1 - vowel_ratio if n_letters > 0 else 0
     char_diversity = unique_chars / length
 
-    score = (
+    score = (           # add justification for this
         0.45 * entropy_norm +
         0.25 * digit_ratio +
         0.15 * consonant_ratio +

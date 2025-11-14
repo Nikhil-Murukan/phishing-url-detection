@@ -1,6 +1,0 @@
-tree fcc929dd805626ad2bf18cfa80bba24221d89d05
-.DS_Store
-leigitimate/
-phishing/
-preprocessed/
-processed/
